@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "template",
+    "slug": "template",
+    "version": "1.0.0",
+    "scheme": "template",
+    "web": {
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+      }
+    }
+  }
+}
